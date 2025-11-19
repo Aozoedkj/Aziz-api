@@ -1,0 +1,9 @@
+{
+  "apiUrl": "https://mikasatalks-10031946.chipp.ai/api/chat",
+  "headers": {
+    "accept": "*/*",
+    "content-type": "application/json",
+    "user-agent": "Mozilla/5.0 GoatBot Integration",
+    "Referer": "https://mikasatalks-10031946.chipp.ai/w/chat/"
+  }
+}
